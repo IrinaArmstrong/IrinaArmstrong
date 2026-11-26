@@ -4,6 +4,8 @@ Researcher in Multimodal Large Language Models and Video-Language Models.
 Senior Applied Mathematician at Innopolis University.  
 AI Researcher at FusionBrain Lab, Artificial Intelligence Research Institute (AIRI).
 
+**CV: https://irinaarmstrong.github.io/**
+
 ---
 
 ### 🔬 Research Focus
